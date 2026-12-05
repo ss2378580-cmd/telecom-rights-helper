@@ -70,7 +70,13 @@ def show_sources(sources, label):
 
 
 def show(result):
-    if result["status"] == "answered":
+    if result["status"] == "chat":
+        st.markdown(result["answer"])
+    elif result["status"] == "answered":
+        st.markdown(result["answer"])
+        show_sources(result["sources"], "Sources")
+    elif result["status"] == "related":
+        st.info("My documents don't answer this directly. This is the closest information I found.")
         st.markdown(result["answer"])
         show_sources(result["sources"], "Sources")
     elif result["status"] == "refused":
@@ -86,7 +92,7 @@ typed = st.chat_input("Ask about porting, complaints, recharges, spam calls...",
 question = (typed or st.session_state.pop("pending", None) or "").strip()
 
 if not history and not question:
-    st.info("Ask a question below, or pick an example on the left. Each question is answered on its own.")
+    st.info("Ask a question below, or pick an example on the left. You can follow up with 'more details'.")
 
 for past_question, past_result in history:
     st.chat_message("user").write(past_question)
@@ -98,7 +104,8 @@ if question:
     with st.chat_message("assistant"):
         try:
             with st.spinner("Searching the documents..."):
-                result = rag.answer(question)
+                previous = next((r["topic"] for _, r in reversed(history) if r.get("topic")), None)
+                result = rag.answer(question, previous)
         except Exception as error:
             result = {"status": "error", "answer": f"Search failed: {error}", "sources": []}
         show(result)

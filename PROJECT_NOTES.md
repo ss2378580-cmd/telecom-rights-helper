@@ -80,3 +80,11 @@ The earlier "Failures found" and results table above describe the first version.
 
 ## Prompt refinement
 The app now uses prompt v3; this replaces the notes above saying only one prompt exists. See PROMPT_HISTORY.md.
+
+## Chat behaviour added after user testing
+Found by trying the live app: "hi" and "more details" were refused.
+- Greetings, "how are you" and thanks get fixed replies (no documents, no sources).
+- Follow-ups are rewritten into standalone questions using only the previous question.
+- When there is no direct answer, cited related information can be shown, labelled as not a direct answer.
+- Unrelated questions are still declined. In the held-out set, "Which operator has the best network in my
+  city?" now shows labelled related information instead of a refusal. Conversation checks: chat_test.py.
