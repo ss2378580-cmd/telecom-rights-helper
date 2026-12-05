@@ -33,7 +33,7 @@ BADGES = {
 }
 
 st.html("""<style>
-.block-container {max-width: 820px; padding-top: 2.5rem;}
+.block-container {max-width: 820px; padding-top: 4.5rem;}
 .hero {background: linear-gradient(135deg, #4f46e5, #7c3aed); color: #fff; border-radius: 20px;
        padding: 28px 30px; margin-bottom: 8px; box-shadow: 0 10px 30px rgba(79,70,229,.25);}
 .hero h1 {color: #fff; font-size: 1.9rem; margin: 0 0 6px; padding: 0;}
