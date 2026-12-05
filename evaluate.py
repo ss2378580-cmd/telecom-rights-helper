@@ -68,7 +68,7 @@ def main(with_answers, tests, suffix):
         if with_answers:
             result = rag.answer(question)
             row.update(status=result["status"], answer=result["answer"], correct="", grounded="")
-            time.sleep(5)  # free-tier rate limit
+            time.sleep(9)  # free-tier rate limit
         rows.append(row)
         print(f"{'PASS' if passed else 'FAIL'}  {score:.2f}  {question}")
 

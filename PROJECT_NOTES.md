@@ -77,3 +77,6 @@ refused. Failure left in on purpose: "How long is my porting code valid?" was re
 says 4 days (30 in J&K, Assam, North East). It uses "porting code" instead of "UPC".
 Unsupported questions that pass the score cut-off rely on the model's NOT_FOUND rule.
 The earlier "Failures found" and results table above describe the first version.
+
+## Prompt refinement
+The app now uses prompt v3; this replaces the notes above saying only one prompt exists. See PROMPT_HISTORY.md.
