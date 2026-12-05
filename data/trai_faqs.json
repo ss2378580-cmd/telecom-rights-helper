@@ -1,0 +1,548 @@
+[
+ {
+  "category": "bill",
+  "question": "Can a service provider levy charge for provision of hard copy of the bill?",
+  "answer": "TRAI has prohibited levy of charges for provision of hard copy of the bill to the post-paid subscribers.",
+  "url": "https://www.trai.gov.in/faqcategory/bill",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "bill",
+  "question": "Am I eligible to receive my mobile bill via email or a hard copy?",
+  "answer": "Yes, service providers are required to offer customers the option of receiving their bills via email and hard copy. The current provision of providing hard copy of the bill free of cost as default option as per present provisions continues. However, if any customer opts for receipt of the bill through e-mail, instead of hard copy, the service providers can supply the same after obtaining explicit consent from the consumers.",
+  "url": "https://www.trai.gov.in/faqcategory/bill",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "bill",
+  "question": "How will my telephone bill be provided if I am a person with a disability?",
+  "answer": "Service providers must offer bills to persons with disabilities (PwD) in accessible form based on their choice e.g., for the persons with low vision, telephone or mobile bills may be provided in large font size; visually impaired persons may opt to get the telephone bill in Braille script; persons with such disability may opt for electronic bill in machine readable form, etc.",
+  "url": "https://www.trai.gov.in/faqcategory/bill",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "broadband",
+  "question": "Can the wireless Internet connection be misused?",
+  "answer": "Yes, there is a possibility of the wireless Internet connection getting misused, particularly if the Internet access is provided through Wi-Fi. To avoid that one should use proper authentication methods by using secured password and user name.",
+  "url": "https://www.trai.gov.in/faqcategory/broadband",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "broadband",
+  "question": "Will keeping the modem on make any difference in the download limits?",
+  "answer": "Yes it can make some difference. When the PC and Modem is kept on, there is a trickling of packets from the Internet into the system, even though the PC is not connected to the Internet. Therefore, it is advisable to keep the modem off when one is not accessing Internet.",
+  "url": "https://www.trai.gov.in/faqcategory/broadband",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "broadband",
+  "question": "What is the fair speed usage limit in case of unlimited data plan?",
+  "answer": "This is the limit of data consumption upto which the subscriber get the promised speed. After the limit get exhausted, the speed is reduced. TRAI has mandated the Telecom Service Provider clearly specifying their fair usage limit and the data speed to be provided after the fair usage limit gets exhausted.",
+  "url": "https://www.trai.gov.in/faqcategory/broadband",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "broadband",
+  "question": "Even though broadband is not used frequently, still huge bills are received. What could be the reason?",
+  "answer": "Broadband service is available under various types of tariff packages with different download limits. Additional download of data beyond the permissible limit would attract additional charges. Therefore, user should subscribe to a Broadband package, which suits his/her requirement.",
+  "url": "https://www.trai.gov.in/faqcategory/broadband",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "broadband",
+  "question": "What is the minimum prescribed download and upload speed for broadband service?",
+  "answer": "TRAI does not prescribe any minimum download or upload speed. However, TRAI has mandated all service providers to indicate the typical download and upload speed generally available to the consumers in all tariff offerings. Further, during testing, at least 90% of the measured test samples must have download and upload speeds greater than or equal to the declared typical speed.",
+  "url": "https://www.trai.gov.in/faqcategory/broadband",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "broadband",
+  "question": "How can a subscriber measure the download and upload speed of his Broadband connection?",
+  "answer": "Customers can check the speed through TRAI MySpeed App. Further, the test results of various customers are presented on TRAI MySpeed App/ Portal. The portal can be accessed through the link: myspeed.trai.gov.in",
+  "url": "https://www.trai.gov.in/faqcategory/broadband",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "clip",
+  "question": "Can the service provider charge for CLIP facility?",
+  "answer": "Yes, the service provider can charge for CLIP facility. However, charges for CLIP cannot be made compulsory in any tariff plan. Whenever CLIP is made chargeable, it shall be optional for subscribers and should be transparently conveyed.",
+  "url": "https://www.trai.gov.in/faqcategory/clip",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "complaint",
+  "question": "What is the role of TRAI in handling telecom consumer complaints?",
+  "answer": "In order to protect the interests of consumers, TRAI has mandated all Telecom Service Providers to establish a two-tier complaint/grievance redressal mechanism for handling consumer complaints. Through this mechanism, a consumer can lodge service-related complaints at the complaint centre of his/her Telecom Service Provider (TSP). In case a complaint is not redressed satisfactorily by the Service Provider at the complaint centre, an appeal can be registered with the Appellate Authority of the TSPs. (The details of concerned regulations can be Download here ). It is clarified that individual consumer complaints are not handled by the TRAI.",
+  "url": "https://www.trai.gov.in/faqcategory/complaint",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "complaint",
+  "question": "How can I register my complaint?",
+  "answer": "Complaints can be lodged at the Complaint Centre of the respective Service Providers. To get the details of the complaint center for lodging a complaint with your telecom service provider, Click Here .",
+  "url": "https://www.trai.gov.in/faqcategory/complaint",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "complaint",
+  "question": "What happens when I register my complaint with the Complaint Centre?",
+  "answer": "The Complaint Centre of the service provider, immediately on receipt of a complaint from a consumer, shall register such complaint and communicate, through SMS, to the consumer the docket number, date and time of registration of the complaint and the time within which the complaint is likely to be resolved. The Service providers take further actions to resolve the complaints as per processes defined.",
+  "url": "https://www.trai.gov.in/faqcategory/complaint",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "complaint",
+  "question": "What is the time limit for resolution of the complaints at the Complaint Centre?",
+  "answer": "The Service Provider has to redress the complaints lodged at its Complaint Centre as per the provisions in the QoS Regulations. Where a time limit has not been specified under the Quality of Service regulations issued by the Authority, the complaints and service requests shall be addressed within a time period not exceeding three days.",
+  "url": "https://www.trai.gov.in/faqcategory/complaint",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "complaint",
+  "question": "How will I know of the completion of action on my complaint?",
+  "answer": "On completion of action on a complaint, the service provider shall communicate to the consumer, through SMS or email or post, the details of action taken on the complaint and the procedure for preferring appeal to the Appellate Authority.",
+  "url": "https://www.trai.gov.in/faqcategory/complaint",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "complaint",
+  "question": "If the complainant is not satisfied with the redressal of the complaint at the Complaint Centre, who should be contacted?",
+  "answer": "Where a consumer is not satisfied with the redressal of his complaint by the Complaint Centre, or his complaint remains unaddressed or no intimation of redressal of the complaint is received within the period specified in regulation 8, such consumer may prefer an appeal to the Appellate Authority of the concerned service provider for redressal of his complaint. To get details of the appellate authority to escalate the issue in case your complaint has not been addressed satisfactorily by the telecom service provider, Click Here.",
+  "url": "https://www.trai.gov.in/faqcategory/complaint",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "complaint",
+  "question": "Is there any time limit for making appeal to the appellate authority?",
+  "answer": "Every appeal under sub-regulation (1) shall be preferred within a period of thirty days after the expiry of the time limit specified in regulation 8; Provided that the Appellate Authority may entertain an appeal after the expiry of the said period of thirty days but before three months from the expiry of the time limit specified in regulation 8, if it is satisfied that there was sufficient cause for not filing it within that period.",
+  "url": "https://www.trai.gov.in/faqcategory/complaint",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "complaint",
+  "question": "What is the time limit for disposal of an appeal by the appellate authority?",
+  "answer": "The time limit for disposal of the appeal by the appellate authority is approximately 39 days from the date of filing of the appeal.",
+  "url": "https://www.trai.gov.in/faqcategory/complaint",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "miscellaneous",
+  "question": "What is the role of TRAI in commissioning-installation of mobile towers?",
+  "answer": "Telecom Regulatory Authority of India (TRAI) is neither directly nor indirectly involved in any manner, in levy of any tax /fees on leasing of premises for installation of mobile towers or for issuing any “No Objection Certificates” for the purpose.",
+  "url": "https://www.trai.gov.in/faqcategory/miscellaneous",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "miscellaneous",
+  "question": "How blackout days are different from normal days?",
+  "answer": "Blackout days are special days on which Service Providers do not allow free/ concessional calls/ SMS. Tariff on these days will be as per the base plan in which consumer is enrolled. The number of blackout days is limited to five days in a calendar year. Service provider will publish the list of blackout days applicable for the calendar year on their respective websites before start of the year.",
+  "url": "https://www.trai.gov.in/faqcategory/miscellaneous",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "mobile-number-portability",
+  "question": "What is Mobile Number Portability?",
+  "answer": "Mobile Number Portability is a facility which allows a subscriber to retain his mobile telephone number when he moves from one Access Provider to another irrespective of the mobile technology or from one cellular mobile technology to another of the same Access Provider. If a subscriber is not satisfied with the services of his current operator due to any reason, he can port his mobile number to another service provider of his choice.",
+  "url": "https://www.trai.gov.in/faqcategory/mobile-number-portability",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "mobile-number-portability",
+  "question": "What is the eligibility criterion for receiving a Unique Porting Request (UPC)?",
+  "answer": "A valid Unique Porting Code (UPC), which is an 8-digit code and is essential for initiating a porting request. Satisfying all the following eligibility criteria will ensure receiving a UPC through SMS on the mobile number – (a) Activation in the present operator’s network is more than 90 days. (b) In the case of a Post-Paid mobile connection, the subscriber has cleared ‘Outstanding dues’ towards the existing telecom service provider for the issued bill(s) as per normal billing cycle. (c) Request for change of ownership of mobile number is not in process. (d) The mobile number sought to be ported is not sub-judice. (e) The porting of the mobile number is not prohibited by the court of law. (f) For a Corporate mobile number, the porting request - ( i ) is to be accompanied by an authorisation letter from authorised signatory. (ii) does not seek simultaneous porting of more than 100 mobile numbers, all belonging to the same donor operator (g) There are no pending contractual obligation(s) to be fulfilled by the subscriber as per the exit clause provided in the subscriber agreement. (h) A period of seven days has elapsed from the date of SIM swap/ replacement. In case the validations of any one or more conditions (a) to (h) are negative, the request for UPC will be rejected and the reason for rejection will be provided through SMS to the subscriber.",
+  "url": "https://www.trai.gov.in/faqcategory/mobile-number-portability",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "mobile-number-portability",
+  "question": "How to generate UPC and what is the procedure for porting a mobile number?",
+  "answer": "(a) Generate UPC at the point of sale of the Recipient Operator, i.e. the new operator, where the subscriber wants to port his/ her mobile number to. For this, an SMS is to be sent from the mobile number which is to be ported, the word ‘PORT’ (which shall be case-insensitive, i.e., it can be ‘port’ or ‘Port’ etc.) followed by a space and the ten-digit mobile number which is to be ported, to 1900. The UPC will be received through SMS from 1901 on the same mobile number. (b) Fill the Customer Acquisition Form (CAF) and Porting Form of the Recipient Operator of choice and mention the valid UPC. After submission of necessary payment and requisite KYC documents, collect new SIM from the operator at customer service centre/ Point of Sale. An SMS will be received from the MNP service provider confirming submission of the porting request, along with the available withdrawal window of 24 Hours. (c) Porting within a Licensed Service Area (LSA) (e.g. porting within Gujarat LSA) takes 3 working days. The porting from one LSA to another LSA (e.g. Delhi to Mumbai) takes 5 working days. Also, in case of porting of Corporate number, porting time is 5 working days. [there are 22 geographical regions in the country designated as licensed service areas (LSAs)]. Porting time in Jammu & Kashmir, Assam, and North East LSAs, shall be up to 15 working days. The subscriber will receive an SMS, indicating the date and time for porting, which takes place during night hours and there shall be no service period for a maximum period of 4 hours. (d) Insert the new SIM in the phone. Post verification, the mobile number will be active on the network of new service provider.",
+  "url": "https://www.trai.gov.in/faqcategory/mobile-number-portability",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "mobile-number-portability",
+  "question": "What are the grounds of rejection of porting request?",
+  "answer": "For individual subscribers’ mobile numbers - the porting request submitted by the subscriber to the Recipient Operator, with a valid UPC, within the validity period of UPC, will not be rejected. For Corporate mobile numbers – the porting request may be rejected by his existing operator, if the porting request is not accompanied by a valid authorization letter, signed and issued by the Authorised signatory of the corporate entity.",
+  "url": "https://www.trai.gov.in/faqcategory/mobile-number-portability",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "mobile-number-portability",
+  "question": "How can a subscriber withdraw his porting request?",
+  "answer": "A subscriber may withdraw the porting request within 24 hours of submitting porting request by sending SMS to 1900. To cancel the port request, SMS the word, ‘CANCEL’ (which shall be case-insensitive, i.e. it can be ‘cancel’ or ‘Cancel’ etc.), followed by a space and the ten-digit mobile number, whose porting request is sought to be cancelled. With this, the port request and the existing UPC shall be cancelled. Also, after withdrawal, customer shall not be entitled to any refund of the porting charges paid, if any.",
+  "url": "https://www.trai.gov.in/faqcategory/mobile-number-portability",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "mobile-number-portability",
+  "question": "What is the validity period of UPC?",
+  "answer": "UPC will be valid for 4 (four) days for all LSAs, except Jammu & Kashmir, Assam and North East LSAs, where it will remain valid for 30 days. [For Counting validity of UPC, the day on which UPC is generated is excluded.]",
+  "url": "https://www.trai.gov.in/faqcategory/mobile-number-portability",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "mobile-number-portability",
+  "question": "What is the limit for corporate numbers porting attached to a single Authorization letter?",
+  "answer": "Request for up to 100 Corporate mobile numbers can be made through a single Authorization letter.",
+  "url": "https://www.trai.gov.in/faqcategory/mobile-number-portability",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "mobile-number-portability",
+  "question": "What are the charges to be paid for porting a mobile number?",
+  "answer": "The porting charge is Rupees six and forty-six paisa only for each porting request, if asked by the Recipient operator.",
+  "url": "https://www.trai.gov.in/faqcategory/mobile-number-portability",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "mobile-number-portability",
+  "question": "How can a telecom Subscriber get information about status of his MNP request?",
+  "answer": "The subscriber will be informed through SMS at every stage of porting i.e. submission of porting request, port withdrawal (if any), porting schedule, deactivation time by Donor operator and activation of SIM by new operator/Recipient Operator",
+  "url": "https://www.trai.gov.in/faqcategory/mobile-number-portability",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "mobile-number-portability",
+  "question": "What are Licensed Service Areas (LSAs) and MNP Zones?",
+  "answer": "The country has been divided into 22 geographical regions designated as LSAs. For the purpose of MNP, there are 2 MNP Zones with 11 LSAs each. They are as under: Zone-1 Service Area Zone-2 Service Area Jammu & Kashmir Karnataka Haryana Kerala Punjab Andhra Pradesh Himachal Pradesh Tamil Nadu Rajasthan Assam Uttar Pradesh(East) Bihar Uttar Pradesh(West) Odisha Gujarat West Bengal Delhi North East Maharashtra Madhya Pradesh Mumbai Kolkata",
+  "url": "https://www.trai.gov.in/faqcategory/mobile-number-portability",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "mobile-number-portability",
+  "question": "What will happen to the unspent balance of the prepaid mobile subscriber after porting?",
+  "answer": "Upon porting of a pre-paid mobile number, the unspent balance amount, if any, at the time of porting shall lapse.",
+  "url": "https://www.trai.gov.in/faqcategory/mobile-number-portability",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "mobile-number-portability",
+  "question": "What will happen to the refundable deposit available with the donor operator of the postpaid mobile subscriber after porting?",
+  "answer": "Upon porting of a postpaid mobile number, the Donor Operator shall refund to the subscriber, all amounts due to such subscriber on account of refundable payments or deposits made by such subscriber to the Donor Operator.",
+  "url": "https://www.trai.gov.in/faqcategory/mobile-number-portability",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "plans-tariff",
+  "question": "What are the roaming charges for my network?",
+  "answer": "The roaming charges vary from one service provider to another. A subscriber can know about roaming charges by contacting his service provider. However TRAI has put a ceiling limit on national roaming charges that can be charged by Service providers from subscribers. These are as follows: • Rs. 0.80 per minute for outgoing local calls. • Rs. 1.15 per minute for outgoing National Long Distance (NLD). • Rs. 0.45 per minute for incoming calls. • Rs. 0.25 for outgoing local SMS. • Rs. 0.38 for outgoing long distance (inner- circle) SMS. • Receiving SMS is free while on national roaming. • There are no roaming charges on data usage.",
+  "url": "https://www.trai.gov.in/faqcategory/plans-tariff",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "plans-tariff",
+  "question": "Is there a minimum validity period prescribed for tariff plans?",
+  "answer": "A tariff plan, once offered by a service provider, shall be available to a subscriber for a minimum period of SIX months from the date of enrolment of the subscriber to the tariff plan. This implies that no tariff component of that plan can be hiked for a period of 6 months from the date of enrolment of a subscriber to that tariff plan. Service providers may though reduce the tariff. However, the Subscribers are free to move to other tariff plans of their choice at any time.",
+  "url": "https://www.trai.gov.in/faqcategory/plans-tariff",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "plans-tariff",
+  "question": "Can a subscriber view tariff plan offered by various TSPs at a single place",
+  "answer": "Yes, a subscriber can view tariff plans and other tariff instruments and make comparisons offered by TSPs at tariff portal of TRAI.",
+  "url": "https://www.trai.gov.in/faqcategory/plans-tariff",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "plans-tariff",
+  "question": "Is there a single tariff plan, which may best suit all subscribers?",
+  "answer": "There is no single tariff plan which is uniformly best suited for each and every subscriber. There are a large number of tariff schemes in the market targeted at different user categories. It is essential for a subscriber to estimate his expected volume of usage and the pattern of usage and other preferences before deciding on the plan he should subscribe to.",
+  "url": "https://www.trai.gov.in/faqcategory/plans-tariff",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "plans-tariff",
+  "question": "Whether any charges have to be paid for migration from one plan to another?",
+  "answer": "No charges are payable by the subscriber for migration from one tariff plan to another tariff plan.",
+  "url": "https://www.trai.gov.in/faqcategory/plans-tariff",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "plans-tariff",
+  "question": "Are tariffs for mobiles/fixedline fixed by TRAI?",
+  "answer": "No, TRAI does not fix price/tariff for mobile/ fixedline plans. The Telecom Service Providers (TSPs) have the flexibility to offer different tariff plans and schemes with multiple combinations of fixed charges, periods of validity and usage charges depending on the market conditions and other commercial conditions, while following the regulatory principles of being transparent, non-discriminatory and non-predatory.",
+  "url": "https://www.trai.gov.in/faqcategory/plans-tariff",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "plans-tariff",
+  "question": "Does my mobile operator offer any 30-day plan or a plan that can be renewed every month on the same date?",
+  "answer": "Yes, every service provider offers at least one Plan/Tariff for 30 days and also one plan which shall be renewable on the same date of every month and in case the date of such renewal is not available in a month, the date of renewal shall be the last date of that month while giving an option of monthly tariff and recharge thereof.",
+  "url": "https://www.trai.gov.in/faqcategory/plans-tariff",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "plans-tariff",
+  "question": "Can a service provider change the existing terms and conditions of the tariff plan without informing the customer?",
+  "answer": "No. The service provider cannot change the terms and conditions of the existing tariff plan without giving a notice of 30 days to its customers.",
+  "url": "https://www.trai.gov.in/faqcategory/plans-tariff",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "plans-tariff",
+  "question": "How will I know about different plans/tariffs that are available with any mobile operator?",
+  "answer": "TRAI has mandated that every service provider follows transparency and publish information about all its available plans through its Customer Care Centres, the points of sale, retail outlets, on its website and its App.",
+  "url": "https://www.trai.gov.in/faqcategory/plans-tariff",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "postpaid",
+  "question": "How will the post-paid subscribers know his/her credit limit?",
+  "answer": "Credit limit is set for every post-paid subscriber and it is mandatory for Service Providers to convey the same to the consumers in advance. The initial credit limit has to be intimated within 7 days of activation of the service. Consequences of charges exceeding the credit limit as well as the manner in which the credit limit can be enhanced is to be informed to the subscriber in advance. The credit limit set for a post-paid customer is to be included in the monthly statement/bill.",
+  "url": "https://www.trai.gov.in/faqcategory/postpaid",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "postpaid",
+  "question": "Is it mandatory for operators to convey to post-paid subscribers all compulsory fixed charges?",
+  "answer": "Yes, all monthly fixed charges, which are compulsory under a given tariff plan are to be shown under one head, for clarity and comparison of different tariff plans on offer.",
+  "url": "https://www.trai.gov.in/faqcategory/postpaid",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "prepaid",
+  "question": "A prepaid subscriber feels that he is being overcharged. Can he get itemized usage details in respect of his mobile connection?",
+  "answer": "Yes, if a prepaid subscriber makes a request for itemized usage details, the service provider is required to supply to him the same for a period of six months preceding the month in which the request has been made. The service provider may charge a reasonable cost not exceeding Rupees Fifty for providing such details.",
+  "url": "https://www.trai.gov.in/faqcategory/prepaid",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "prepaid",
+  "question": "Can a pre-paid subscriber migrate to post-paid and vice-versa?",
+  "answer": "Yes, migration from pre-paid to post-paid and vice-versa is allowed without any migration charge and without having change in mobile number.",
+  "url": "https://www.trai.gov.in/faqcategory/prepaid",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "prepaid",
+  "question": "Can a prepaid subscriber avail any services even after his talk time is exhausted?",
+  "answer": "Services which do not affect talk time value, including incoming voice calls and SMS shall continue to be available to the prepaid subscribers during validity period even after talk time value has exhausted.",
+  "url": "https://www.trai.gov.in/faqcategory/prepaid",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "recharge-coupons-top-ups",
+  "question": "Is permissible for service providers to charge processing fee on talk-time top-ups?",
+  "answer": "Service provider shall not charge fixed charges / processing fees etc., on exclusive talk-time top-ups. However, nominal fee not exceeding 10% of the top up value subjected to the ceiling of Rs.2/- towards administrative cost as well as applicable service tax can be levied.",
+  "url": "https://www.trai.gov.in/faqcategory/recharge-coupons-top-ups",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "recharge-coupons-top-ups",
+  "question": "Can the unused amount in recharge coupons be carried forward?",
+  "answer": "Yes, any unused balance in the prepaid account shall be carried forward and credited if the subscriber recharges within the period specified for the purpose.",
+  "url": "https://www.trai.gov.in/faqcategory/recharge-coupons-top-ups",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "redressal-consumer-grievances",
+  "question": "A consumer has made a request for termination (closure) of the service. How long has he to wait? What about rentals and other dues?",
+  "answer": "The service provider shall terminate the connection within 7 (seven) working days of receipt of customer’s request. Termination/ closure of service should not be withheld on account of pending dues or any other reason. It is further clarified that no billing or charging should be done beyond seven working days of receipt of customer’s request. Also, the respective service providers are required to refund security deposit within a period of 45 days after closure of the connection. In case security deposit is not refunded within the stipulated period, service providers are required to pay interest to the customer at the rate of 10% per annum for the actual delay beyond 45 days.",
+  "url": "https://www.trai.gov.in/faqcategory/redressal-consumer-grievances",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "redressal-consumer-grievances",
+  "question": "What is the time limit within which a billing/ charging complaint has to be resolved?",
+  "answer": "A billing/ charging complaint has to be resolved within 4 weeks. Any credit/ waiver/ adjustment, arising out of such resolution of complaint has to be made to customer’s account within one week of resolution of the complaint.",
+  "url": "https://www.trai.gov.in/faqcategory/redressal-consumer-grievances",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "redressal-consumer-grievances",
+  "question": "In case the fault is not rectified within the certain period, is the customer entitled to any relief?",
+  "answer": "Yes, in case of Access service (wireline) and Broadband (wireline) service, if fault is repaired after three (3) working days, the customer is entitled to rent rebate/ validity extension as follows: • A post-paid subscriber will get a proportional rent rebate, credited in the next bill, for actual number of days during which the fault remains pending. • The validity of tariff offering of prepaid subscriber shall be increased for actual number of days during which the fault remains pending.",
+  "url": "https://www.trai.gov.in/faqcategory/redressal-consumer-grievances",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "redressal-consumer-grievances",
+  "question": "What is the time limit for disposal of an appeal by the appellate authority?",
+  "answer": "The time limit for disposal of the appeal by the appellate authority is 39 days from the date of filing of the appeal. The Appellate authority is required to consult the Advisory Committee having a representative of TRAI registered CAG while disposing of the appeal.",
+  "url": "https://www.trai.gov.in/faqcategory/redressal-consumer-grievances",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "redressal-consumer-grievances",
+  "question": "Is there any time limit for making appeal to the appellate authority?",
+  "answer": "Yes, the appeal has to be filed within 30 days after expiry of time limit prescribed for redressal of complaint. However, the appellate authority may entertain any appeal filed after the expiry of 30 days.",
+  "url": "https://www.trai.gov.in/faqcategory/redressal-consumer-grievances",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "redressal-consumer-grievances",
+  "question": "If the complainant is not satisfied with the redressal of the complaint at the Call Centre level, who should be contacted?",
+  "answer": "The complainant should contact Appellate Authority of the service provider and lodge his appeal. There are no fee charges for filling the appeal. The contact details of Appellate Authority are available on the service provider’s web site. A customer can register his appeal with the Appellate Authority of service provider also by dialling toll free no. 198.",
+  "url": "https://www.trai.gov.in/faqcategory/redressal-consumer-grievances",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "redressal-consumer-grievances",
+  "question": "What is the time limit for redressal of complaints at the Call Centre?",
+  "answer": "The Call Centre has to redress the complaints as per the provisions in the QoS Regulation where no parameters are prescribed, complaints relating to faults/disruption of service have to be rectified within 3 days and all other complaints with 7 days.",
+  "url": "https://www.trai.gov.in/faqcategory/redressal-consumer-grievances",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "redressal-consumer-grievances",
+  "question": "Can TRAI help a consumer in resolving individual complaints?",
+  "answer": "The TRAI Act, 1997 does not envisage handling of individual consumer complaints by TRAI. As per the Telecom Consumers Protection Regulations, 2012, a Subscriber is required to take recourse of the two tier mechanism of call centre and the Appellate authority of the service provider for having the grievance redressed.",
+  "url": "https://www.trai.gov.in/faqcategory/redressal-consumer-grievances",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "roaming",
+  "question": "Charges applicable for SMS free while on international roaming?",
+  "answer": "Consumers are advised to check with their operator for tariff details applicable to the partner operator of countries being visited.",
+  "url": "https://www.trai.gov.in/faqcategory/roaming",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "roaming",
+  "question": "Whether any fixed charge/rental can be levied by the service provider for providing national roaming services?",
+  "answer": "No fixed charge/rental in any form is permitted for accessing national roaming services.",
+  "url": "https://www.trai.gov.in/faqcategory/roaming",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "roaming",
+  "question": "What is Bill Shock, and how is it handled by service providers?",
+  "answer": "Bill Shock occurs when a subscriber's mobile bill spikes during its usage in foreign countries. Every service provider shall ensure that the international mobile roaming service is inactive by default for all consumers and shall be activated only on the request of a consumer and once activated, it may be deactivated at any time on the request of the consumer. Service providers are required to send alerts when charges reach specific thresholds (e.g., 50%, 75%, 100%) to avoid such situations.",
+  "url": "https://www.trai.gov.in/faqcategory/roaming",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "roaming",
+  "question": "How will I know if my International Roaming has been activated and what are the charges charged by operator?",
+  "answer": "Every service provider shall, immediately on activation of international mobile roaming service, provide to the consumer, through SMS, email and mobile application the following information i. the fact of activation of international mobile roaming service; and ii. the applicable tariff (if any) for the activation of international mobile roaming service (one-time charges as well as recurring charges as may be applicable).",
+  "url": "https://www.trai.gov.in/faqcategory/roaming",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "sms",
+  "question": "Is incoming SMS free while roaming?",
+  "answer": "Yes",
+  "url": "https://www.trai.gov.in/faqcategory/sms",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "trai-apps",
+  "question": "What is the feature of TRAI MyCALL app?",
+  "answer": "The App is under upgradation. FAQ will be modified after upgradation of the App.",
+  "url": "https://www.trai.gov.in/faqcategory/trai-apps",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "trai-apps",
+  "question": "What are the features of MySpeed (TRAI) app?",
+  "answer": "The App is under upgradation. FAQ will be modified after upgradation of the App.",
+  "url": "https://www.trai.gov.in/faqcategory/trai-apps",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "trai-apps",
+  "question": "What are the features of Do Not Disturb (DND 2.0) app?",
+  "answer": "The app helps users to register their preference for DND, change his preference and monitor the status of his complaints with regards to UCC. o This app consists of an intelligent spam detection engine (for SMS only) to assist the subscriber in reporting. o Anti-SPAM engine works on crowd sourced feedback and dictionary built-up process. o App will suggest probable SPAM for unknown SMSs/ Calls. o Users can also suggest/ mark unsolicited Calls/ SMS as SPAM. o Updates about action taken on complaints within the App.",
+  "url": "https://www.trai.gov.in/faqcategory/trai-apps",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "trai-apps",
+  "question": "What are the different types of TRAI apps available and in which operating system?",
+  "answer": "There are 3 TRAI apps available namely Do Not Disturb (DND 2.0) , MySpeed (TRAI) and TRAI MyCALL . These 3 apps are available in Android operating system and MySpeed (TRAI) & TRAI MyCALL are also available on iOS.",
+  "url": "https://www.trai.gov.in/faqcategory/trai-apps",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "unsolicited-commercial-communicationsucc",
+  "question": "Is it permitted to use mobile number for Telemarketing activities?",
+  "answer": "No. In case a consumer uses his/her telephone connection to send promotional messages, his telephone connection will be liable for disconnection on the first complaint and his/her name and address may be blacklisted for a period of two years",
+  "url": "https://www.trai.gov.in/faqcategory/unsolicited-commercial-communicationsucc",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "unsolicited-commercial-communicationsucc",
+  "question": "What is the procedure of making a complaint?",
+  "answer": "In case any subscriber receives unsolicited commercial communication after expiry of seven days from the date of his registration in NCPR/DND, he/she may make a complaint to the service provider through voice call or SMS to toll free short code 1909 or through DND App within 3 days of receipt of such UCC. For registering the complaint through SMS, the subscriber should forward the SMS to 1909 in the following format: The UCC, XXXXXXXXX, dd/mm/yy where XXXXXXXXXX is the telephone number or header of the UCC.",
+  "url": "https://www.trai.gov.in/faqcategory/unsolicited-commercial-communicationsucc",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "unsolicited-commercial-communicationsucc",
+  "question": "What is the procedure for registration in NCPR?",
+  "answer": "Consumer can register his/her preference(s) in NCPR by dialling 1909 or by sending SMS to 1909. You can also register using TRAI DND 2.0 mobile app.",
+  "url": "https://www.trai.gov.in/faqcategory/unsolicited-commercial-communicationsucc",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "unsolicited-commercial-communicationsucc",
+  "question": "How can one avoid getting unsolicited commercial communication (UCC)?",
+  "answer": "Consumer can block all commercial communications (calls and SMSs both) or can selectively block UCCs from specified seven categories [1) Banking/insurance/ financial products/credit cards; 2) Real Estate; 3) Education; 4) Health; 5) Consumer goods and automobiles; 6) Communication/ Broadcasting / Entertainment/IT and 7 Tourism and leisure] by registering his/her preference in National customer Preference Register (NCPR) also known as DND Registry.",
+  "url": "https://www.trai.gov.in/faqcategory/unsolicited-commercial-communicationsucc",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "vas",
+  "question": "How to deactivate VAS on mobile services?",
+  "answer": "Consumer can deactivate or stop VAS through a simple process by dialling or sending SMS to 155223 (toll free). Using SMS: Message/Text “STOP” from the mobile number to 155223. Receive a reply from 155223 with a list of VAS products activated on your phone. Press the appropriate key to deactivate the service. SMS confirming deactivation request (IVR/ SMS) followed by another SMS confirming that service has been deactivated will be sent by the operator.",
+  "url": "https://www.trai.gov.in/faqcategory/vas",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "vas",
+  "question": "The service providers activate value added service like hello tunes, ring tunes, background music etc. on a telephone, mobile of a consumer without his/her consent and charge for the same. Is it permissible?",
+  "answer": "The service provider cannot activate any value added service, whether chargeable or free of charge, without the explicit consent of a customer. In case the subscriber seeks to unsubscribe the value added service within 24 hours if the VAS is more than a day or within 6 hours where the service is for a day, from the time of its activation, the service provider has to deactivate the value added service and adjust or refund the deductions made, if any.",
+  "url": "https://www.trai.gov.in/faqcategory/vas",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "wireless-internet",
+  "question": "Can the wireless Internet connection be misused?",
+  "answer": "Yes, there is a possibility of the wireless Internet connection getting misused, particularly if the Internet access is provided through Wi-Fi. To avoid that, one should use proper authentication methods by using a secured password and username.",
+  "url": "https://www.trai.gov.in/faqcategory/wireless-internet",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "wireless-internet",
+  "question": "What are the guidelines for operators to activate/deactivate data on mobile services?",
+  "answer": "No service provider shall activate or deactivate the data service on the Cellular Mobile Telephone connection of a consumer without explicit consent. Subscribers can send SMS by typing ‘START’ or ‘STOP’ to 1925 to activate or deactivate a service. 1925 is a toll-free number, and subscribers can even make calls to 1925 for activation/deactivation of data services. Operators need to send data usage information through SMS or USSD after every session: Data used, Charges deducted, Balance.",
+  "url": "https://www.trai.gov.in/faqcategory/wireless-internet",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "wireless-internet",
+  "question": "Will keeping the modem on make any difference in the download limits?",
+  "answer": "Yes, it can make some difference. When the PC and modem are kept on, there is a trickling of packets from the Internet into the system, even though the PC is not connected to the Internet. Therefore, it is advisable to keep the modem off when one is not accessing the Internet.",
+  "url": "https://www.trai.gov.in/faqcategory/wireless-internet",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "wireless-internet",
+  "question": "What are the guidelines for operators to activate/deactivate data on mobile services?",
+  "answer": "No service provider shall activate or deactivate the data service on the Cellular Mobile Telephone connection of a consumer without explicit consent. Subscribers can send SMS by typing ‘START’ or ‘STOP’ to 1925 to activate or deactivate a service. 1925 is a toll free number and subscribers can even make calls to 1925 for activation/deactivation of data services. Operators need to send data usage information through SMS or USSD after every Session: Data used, Charges deducted, Balance. Service providers will also send alert to the subscribers via SMS./E-mail each time when data usage reaches 50%, 90%, 100% of data limit of his plan.",
+  "url": "https://www.trai.gov.in/faqcategory/wireless-internet",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "wireless-internet",
+  "question": "How can check the 2G, 3G, 4G & 5G coverage status in my locality?",
+  "answer": "TRAI has mandated all the service providers for publishing the service wise map on their websites. The subscribers can visit TRAI website at following for accessing coverage map as published by telecom service providers: Click Here",
+  "url": "https://www.trai.gov.in/faqcategory/wireless-internet",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "wireless-internet",
+  "question": "What is significant network outage?",
+  "answer": "If mobile service of a service provider is not available in a district for more than 4 hours, then it is called as significant network outage (SNO). The service provider must report SNO to the TRAI within 24 hours. If the outage lasts more than 24 hours, then a subscriber is entitled for compensation (proportional rent-rebate for post-paid subscriber and extension of validity for prepaid subscriber).",
+  "url": "https://www.trai.gov.in/faqcategory/wireless-internet",
+  "fetched": "2026-12-05"
+ },
+ {
+  "category": "wireless-internet",
+  "question": "How TRAI monitors the Quality of service provided by various service providers?",
+  "answer": "TRAI regularly monitors the performance of service providers against the benchmark for various Quality of Service parameters laid down by TRAI by way of Quality-of-Service regulations issued from time to time. For monitoring the performance of service providers, TRAI collects License Service Area (LSA) wise Performance Monitoring.",
+  "url": "https://www.trai.gov.in/faqcategory/wireless-internet",
+  "fetched": "2026-12-05"
+ }
+]
