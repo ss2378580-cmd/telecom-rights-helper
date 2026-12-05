@@ -12,6 +12,10 @@ Answers Indian telecom consumer questions from TRAI documents, with sources.
     .venv\Scripts\python -m pip install -r requirements.txt
     .venv\Scripts\python ingest.py
 
+## Deploy (Streamlit Community Cloud)
+Main file `app.py`, Python 3.12. Add `GROQ_API_KEY = "..."` in the app's Secrets box, never in the code.
+The search index is built on first start, which takes a few minutes.
+
 ## Test
     .venv\Scripts\python evaluate.py
     .venv\Scripts\python evaluate.py --answers
